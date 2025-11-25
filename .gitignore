@@ -1,0 +1,7 @@
+*.exe
+
+.vscode
+
+frontBros*
+
+jogos/filipe/raylib

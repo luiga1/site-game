@@ -1,0 +1,13 @@
+footer
+{
+    float: right;
+    background-color: #67bac0;
+
+}
+
+.txt
+{
+    font-family: monospace;
+    font-size: small;
+    text-align: center;
+}

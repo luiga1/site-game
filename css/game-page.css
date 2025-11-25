@@ -1,0 +1,215 @@
+
+body{
+    display: grid;
+    grid-template-columns: 1fr;
+    
+}
+
+.corpo{
+    display: flex;
+    justify-items: center;
+}
+
+img{
+    max-width: fit-content;
+    max-height: fit-content;
+}
+
+.page{
+    display:grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 3vw 3vh;
+    padding: 3vw;
+    padding-top: 2vh;
+}
+
+.img-game{
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Mantém o formato widescreen automaticamente */
+    background: #000;
+}
+
+.gamef{
+    height: 100%;
+    width: 100%;
+}
+
+
+.side-game{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1vh;
+}
+
+.description{
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    padding: 1vh;
+}
+
+.description p{
+  padding: 0.5vh;
+  font-size: 1.5rem;
+}
+
+.capa-game{
+    display: flex;
+    height: auto;
+    width: 100%;
+}
+
+.coment{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+}
+.coment-head{
+   display: flex;
+    align-items: center;
+}
+.user-picture{
+    display: flex;
+    height: 25px;
+    width: auto;
+}
+
+.coments{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5vh;
+}
+
+@media (max-width: 768px){
+/* 1. Body: Sidebar some ou vai para o topo/fundo */
+    body {
+        grid-template-columns: 1fr; /* Coluna única */
+    }
+
+    /* 2. Page: Conteúdo e Sidebar empilham */
+    .page {
+        display: flex; /*tudo se empilha em uma unica coluna*/
+        flex-direction: column;
+        flex-wrap: wrap;
+        padding: 3vh 2vw; /* Ajusta o padding para telas menores */
+        gap: 2vh; /* Reduz o espaçamento */
+    }
+    
+    /* 3. Ajuste de Fontes (Opcional) */
+    .description {
+        font-size: 1em; 
+    }
+
+    .capa-game{
+        height: 30%;
+    }
+
+    .side-game{
+      display:flex;
+      gap:1vh;
+    }
+}
+
+  /* Estilo do Formulário */
+  .comment-form {
+    background: white;
+    padding: 0.5vh;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  input, textarea {
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  
+  input:focus, textarea:focus {
+    border-color: #6c5ce7; /* Cor roxinha bonita */
+  }
+  
+  button {
+    background-color: #6c5ce7;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  button:hover {
+    background-color: #5b4bc4;
+  }
+  
+  /* Estilo do Card de Comentário Individual */
+  .comment-card {
+    background: rgb(194, 230, 231);
+    border-radius: 1.5vw;
+    padding: 1.5vh;
+    margin-bottom: 2vh;
+    box-shadow: 0 0.5vh 0.7vh rgba(0,0,0,0.03);
+    display: flex;
+    gap: 1.5vh;
+    animation: fadeIn 0.5s ease; /* Animação de entrada */
+  }
+  
+  .avatar {
+    width: auto;
+    height: 7vh;
+    background-color: #a29bfe;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-shrink: 0;
+  }
+  
+  .comment-content h4 {
+    margin: 0 0 0.5vw 0;
+    font-size: 1rem;
+    color: #2d3436;
+  }
+  
+  .comment-content p {
+    color: #40494d;
+    font-size: 1rem;
+    line-height: 1.4;
+  }
+  
+  .date-posted {
+    font-size: 0.8rem;
+    color: #b2bec3;
+    margin-left: 0.5vw;
+    font-weight: normal;
+  }
+  
+  /* Animação simples */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+/* Adições do Dengue*/
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+aside{
+    position: fixed;
+    left: 0;
+}
+
+.corpo{
+    margin-top: 100px;
+}
